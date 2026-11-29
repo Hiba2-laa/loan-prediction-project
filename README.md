@@ -20,7 +20,7 @@ End-to-end loan prediction project featuring data cleaning, rigorous Shapiro-Wil
 | File | Description |
 |---|---|
 | `Loan_Prediction_Analysis.ipynb` | The Google Colab notebook containing the full report (code, outputs, statistical commentary, and conclusions) |
-| `train_u6lujuX_CVtuZ9i (1).csv` | The raw dataset (614 rows × 13 columns) |
+| `Loan prediction.csv` | The raw dataset (614 rows × 13 columns) |
 | `README.md` | This file |
 
 ## Methodology
