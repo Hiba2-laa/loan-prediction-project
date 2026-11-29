@@ -44,7 +44,7 @@ End-to-end loan prediction project featuring data cleaning, rigorous Shapiro-Wil
 
 ## How to run
 1. Open the `.ipynb` notebook in Google Colab (via **File > Upload notebook**, or directly from GitHub).
-2. Run the cells; when prompted for file upload, select `train_u6lujuX_CVtuZ9i (1).csv`.
+2. Run the cells; when prompted for file upload, select `Loan prediction.csv`.
 3. Click **Runtime > Run all**.
 
 Libraries: `pandas`, `numpy`, `matplotlib`, `seaborn`, `scipy`, `scikit-learn` (all pre-installed in Google Colab).
