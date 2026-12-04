@@ -4,7 +4,8 @@ End-to-end loan prediction project featuring data cleaning, rigorous Shapiro-Wil
 
 **RM402E – Statistics & Data Analysis · Project (November 2026)**
 
-** Group members:** Hiba2-laa *(add group members & group code if applicable)*
+** Group members:** https://github.com/Hiba2-laa/loan-prediction-project
+https://github.com/kenza-el/loan-prediction-project
 
 ## Research question
 > Which applicant characteristics and financial indicators are associated with home loan approval, and how accurately can we predict loan status from them?
